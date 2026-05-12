@@ -1,4 +1,4 @@
 # cd-semana-2
-touch preguntas-semana2
-touch comandos-terminal
-touch reflexion-semana2
+touch preguntas-semana2.txt
+touch comandos-terminal.txt
+touch reflexion-semana2.txt
